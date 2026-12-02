@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://cponqcw7k51d0"]
+[gd_scene format=3 uid="uid://cponqcw7k51d0"]
 
 [ext_resource type="FontFile" uid="uid://cggb81otl6rku" path="res://menus/redaction-70-latin-400-normal.ttf" id="1_6jvax"]
 [ext_resource type="PackedScene" uid="uid://buei2p7n260rx" path="res://menus/pause_menu.tscn" id="2_s4sly"]
@@ -372,41 +372,41 @@ font_color = Color(0.964742, 0.964742, 0.964742, 1)
 shadow_size = 5
 shadow_color = Color(0.0253638, 0.0253638, 0.0253638, 1)
 
-[node name="debase_player" type="CharacterBody3D" groups=["Human", "Player"]]
+[node name="debase_player" type="CharacterBody3D" unique_id=729725910 groups=["Human", "Player"]]
 wall_min_slide_angle = 3.14159
 script = SubResource("GDScript_5h67k")
 
-[node name="aud_player1" type="AudioStreamPlayer" parent="."]
+[node name="aud_player1" type="AudioStreamPlayer" parent="." unique_id=309436297]
 max_polyphony = 10
 
-[node name="aud_player2" type="AudioStreamPlayer" parent="."]
+[node name="aud_player2" type="AudioStreamPlayer" parent="." unique_id=1734792255]
 
-[node name="aud_player3" type="AudioStreamPlayer" parent="."]
+[node name="aud_player3" type="AudioStreamPlayer" parent="." unique_id=1707443739]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=988831732]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.261884, 0)
 mesh = SubResource("CapsuleMesh_juic7")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=282267354]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00091821, 0.290228, 0)
 shape = SubResource("CapsuleShape3D_py7ks")
 
-[node name="head" type="Node3D" parent="."]
+[node name="head" type="Node3D" parent="." unique_id=429840120]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0340518, 0.764707, 0)
 
-[node name="Camera3D" type="Camera3D" parent="head"]
+[node name="Camera3D" type="Camera3D" parent="head" unique_id=23200593]
 current = true
 fov = 90.0
 
-[node name="pause_menu" parent="head/Camera3D" instance=ExtResource("2_s4sly")]
+[node name="pause_menu" parent="head/Camera3D" unique_id=1204567068 instance=ExtResource("2_s4sly")]
 visible = false
 
-[node name="death_menu" parent="head/Camera3D" instance=ExtResource("3_0ijgc")]
+[node name="death_menu" parent="head/Camera3D" unique_id=1222198459 instance=ExtResource("3_0ijgc")]
 visible = false
 
-[node name="HUD" type="CanvasLayer" parent="head/Camera3D"]
+[node name="HUD" type="CanvasLayer" parent="head/Camera3D" unique_id=712516045]
 
-[node name="hunger_bar" type="ProgressBar" parent="head/Camera3D/HUD"]
+[node name="hunger_bar" type="ProgressBar" parent="head/Camera3D/HUD" unique_id=333180568]
 self_modulate = Color(0.969497, 0.548401, 0, 1)
 clip_children = 2
 anchors_preset = 2
@@ -422,7 +422,7 @@ value = 50.0
 fill_mode = 3
 show_percentage = false
 
-[node name="health_bar" type="ProgressBar" parent="head/Camera3D/HUD"]
+[node name="health_bar" type="ProgressBar" parent="head/Camera3D/HUD" unique_id=617637088]
 self_modulate = Color(0.968627, 0.152941, 0, 1)
 clip_children = 2
 anchors_preset = 2
@@ -437,7 +437,7 @@ value = 50.0
 fill_mode = 3
 show_percentage = false
 
-[node name="interact_test" type="Label" parent="head/Camera3D/HUD"]
+[node name="interact_test" type="Label" parent="head/Camera3D/HUD" unique_id=1014494700]
 visible = false
 anchors_preset = 8
 anchor_left = 0.5
@@ -455,7 +455,7 @@ text = "interact"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="pickup_test" type="Label" parent="head/Camera3D/HUD"]
+[node name="pickup_test" type="Label" parent="head/Camera3D/HUD" unique_id=241087505]
 visible = false
 anchors_preset = 8
 anchor_left = 0.5
@@ -473,7 +473,7 @@ text = "interact"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="dialogue" type="Label" parent="head/Camera3D/HUD"]
+[node name="dialogue" type="Label" parent="head/Camera3D/HUD" unique_id=1106689476]
 process_mode = 3
 visible = false
 anchors_preset = 12
@@ -491,7 +491,7 @@ text = "dialogue"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="value" type="Label" parent="head/Camera3D/HUD"]
+[node name="value" type="Label" parent="head/Camera3D/HUD" unique_id=724702993]
 visible = false
 anchors_preset = 5
 anchor_left = 0.5
@@ -509,7 +509,7 @@ label_settings = SubResource("LabelSettings_6jvax")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="crosshair" type="Label" parent="head/Camera3D/HUD"]
+[node name="crosshair" type="Label" parent="head/Camera3D/HUD" unique_id=106048984]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -527,18 +527,18 @@ text = "."
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="interact_ray" type="RayCast3D" parent="head/Camera3D"]
+[node name="interact_ray" type="RayCast3D" parent="head/Camera3D" unique_id=1473458345]
 target_position = Vector3(0, 0, -2)
 collision_mask = 3
 
-[node name="Left" type="Node3D" parent="head/Camera3D"]
+[node name="Left" type="Node3D" parent="head/Camera3D" unique_id=1230568475]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.515761, -0.287867, -0.627192)
 
-[node name="Right" type="Node3D" parent="head/Camera3D"]
+[node name="Right" type="Node3D" parent="head/Camera3D" unique_id=1096216170]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.516, -0.288, -0.627)
 
-[node name="hitbox_pos" type="Node3D" parent="head/Camera3D"]
+[node name="hitbox_pos" type="Node3D" parent="head/Camera3D" unique_id=1502974835]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.153035, -1.01779)
 
-[node name="floor_ray" type="RayCast3D" parent="."]
+[node name="floor_ray" type="RayCast3D" parent="." unique_id=2058696492]
 target_position = Vector3(0, -2.5, 0)
